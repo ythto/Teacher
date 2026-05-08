@@ -24,4 +24,4 @@ const getSingleDeg = AsyncWrapper(async (req, res, next) => {
     });
 });
 
-module.exports = { postDeg }
+module.exports = { postDeg, getSingleDeg }
